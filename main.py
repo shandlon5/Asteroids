@@ -1,4 +1,5 @@
 import pygame
+import json
 
 import settings
 from constants import SCREEN_WIDTH, SCREEN_HEIGHT
