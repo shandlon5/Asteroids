@@ -1,1 +1,2 @@
 DIFFICULTY = "HARD"
+STUFF = "thn"
